@@ -1,0 +1,1 @@
+select id, title, encode(title::bytea, 'hex') as hex, title from tasks order by createdAt desc limit 5;
